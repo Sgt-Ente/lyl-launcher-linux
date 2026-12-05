@@ -110,3 +110,7 @@ Der Launcher selbst verschwindet, wenn du in Steam bei Arma 3 unter
 
 [MIT](LICENSE). Gilt nur für die Skripte in diesem Repository.
 Der LyL-Launcher, Arma 3 und BattlEye gehören ihren jeweiligen Rechteinhabern.
+
+## Credits
+
+Erstellt von DEINNAME mit Unterstützung von [Claude](https://claude.ai) (Anthropic).
