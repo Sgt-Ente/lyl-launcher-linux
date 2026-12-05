@@ -45,7 +45,7 @@ Getestet unter CachyOS. Andere Distributionen (Arch, Fedora, Ubuntu, Mint …) s
 Terminal öffnen und eingeben:
 
 ```bash
-git clone https://github.com/DEINNAME/lyl-launcher-linux
+git clone https://github.com/egt-ente/lyl-launcher-linux
 cd lyl-launcher-linux
 bash lyl-install.sh
 ```
@@ -113,4 +113,4 @@ Der LyL-Launcher, Arma 3 und BattlEye gehören ihren jeweiligen Rechteinhabern.
 
 ## Credits
 
-Erstellt von DEINNAME mit Unterstützung von [Claude](https://claude.ai) (Anthropic).
+Erstellt von Sgt-Emte mit Unterstützung von [Claude](https://claude.ai) (Anthropic).
