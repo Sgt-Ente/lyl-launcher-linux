@@ -45,7 +45,7 @@ Getestet unter CachyOS. Andere Distributionen (Arch, Fedora, Ubuntu, Mint …) s
 Terminal öffnen und eingeben:
 
 ```bash
-git clone https://github.com/egt-ente/lyl-launcher-linux
+git clone https://github.com/sgt-ente/lyl-launcher-linux
 cd lyl-launcher-linux
 bash lyl-install.sh
 ```
@@ -96,8 +96,11 @@ rm -f ~/.local/share/applications/lyl-launcher-linux.desktop
 rm -f "$(xdg-user-dir DESKTOP)/LyL Launcher.desktop"
 ```
 
-Der Launcher selbst verschwindet, wenn du in Steam bei Arma 3 unter
-*Eigenschaften → Installierte Dateien* den Proton-Ordner löschst bzw. das Spiel neu installierst.
+Um auch den LyL-Launcher selbst zu entfernen, im Proton-Ordner von Arma 3 diesen Ordner löschen:
+
+```
+<Steam-Bibliothek>/steamapps/compatdata/107410/pfx/drive_c/users/steamuser/AppData/Local/Programs/lyl-launcher
+```
 
 ## Dateien
 
@@ -113,4 +116,4 @@ Der LyL-Launcher, Arma 3 und BattlEye gehören ihren jeweiligen Rechteinhabern.
 
 ## Credits
 
-Erstellt von Sgt-Emte mit Unterstützung von [Claude](https://claude.ai) (Anthropic).
+Erstellt von Sgt-Ente mit Unterstützung von [Claude](https://claude.ai) (Anthropic).
